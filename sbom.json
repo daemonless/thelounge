@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-13T23:45:37Z",
+  "generated": "2026-11-28T09:12:30Z",
   "image": "thelounge",
   "tags": {
     "latest-amd64": {
       "app_version": "4.6.0-pre.2",
       "arch": "amd64",
-      "generated": "2026-11-13T23:44:52Z",
+      "generated": "2026-11-28T09:11:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -287,7 +287,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -302,7 +302,7 @@
               "GPLv2"
             ],
             "name": "git",
-            "version": "2.56.0"
+            "version": "2.56.1"
           },
           {
             "licenses": [
@@ -539,7 +539,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -682,7 +682,7 @@
           {
             "name": "@types/node",
             "purl": "",
-            "version": "26.6.6"
+            "version": "26.6.11"
           },
           {
             "name": "@types/responselike",
@@ -1152,7 +1152,7 @@
           {
             "name": "ip-address",
             "purl": "",
-            "version": "10.7.6"
+            "version": "10.7.7"
           },
           {
             "name": "ipaddr.js",
@@ -1197,7 +1197,7 @@
           {
             "name": "jose",
             "purl": "",
-            "version": "6.2.17"
+            "version": "6.2.18"
           },
           {
             "name": "json-buffer",
@@ -1327,7 +1327,7 @@
           {
             "name": "object-inspect",
             "purl": "",
-            "version": "1.13.4"
+            "version": "1.14.0"
           },
           {
             "name": "on-finished",
@@ -1542,7 +1542,7 @@
           {
             "name": "socket.io-adapter",
             "purl": "",
-            "version": "2.5.8"
+            "version": "2.5.9"
           },
           {
             "name": "socket.io-parser",
@@ -1552,7 +1552,7 @@
           {
             "name": "socks",
             "purl": "",
-            "version": "2.8.10"
+            "version": "2.8.11"
           },
           {
             "name": "statuses",
@@ -1567,7 +1567,7 @@
           {
             "name": "string_decoder",
             "purl": "",
-            "version": "1.3.0"
+            "version": "1.4.0"
           },
           {
             "name": "strip-json-comments",
