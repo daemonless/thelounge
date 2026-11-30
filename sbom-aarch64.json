@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-28T10:09:47Z",
+  "generated": "2026-11-30T10:02:14Z",
   "image": "thelounge",
   "tags": {
     "latest-aarch64": {
       "app_version": "4.6.0-pre.2",
       "arch": "aarch64",
-      "generated": "2026-11-28T10:08:55Z",
+      "generated": "2026-11-30T10:00:48Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -284,6 +284,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "expat",
@@ -540,6 +547,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -1723,11 +1737,6 @@
             "version": "1.6.1"
           },
           {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          },
-          {
             "name": "packaging",
             "purl": "",
             "version": "26.3"
@@ -1800,15 +1809,15 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 86,
+        "freebsd": 88,
         "go": 0,
         "java": 0,
         "node": 217,
         "php": 0,
-        "python": 5,
+        "python": 4,
         "ruby": 0,
         "rust": 10,
-        "total": 318
+        "total": 319
       }
     }
   }
