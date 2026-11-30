@@ -38,17 +38,13 @@ ENV THELOUNGE_HOME "/var/opt/thelounge"
 ENV NODE_ENV production
 ENV NODE_OPTIONS=--disable-warning=ExperimentalWarning
 
-RUN pkg update && pkg install -y python3 ${PACKAGES} && \
+RUN pkg-slim enable && \
+    pkg update && pkg install -y python3 ${PACKAGES} && \
     yarn --non-interactive --frozen-lockfile global add thelounge@${THELOUNGE_VERSION} && \
     yarn --non-interactive cache clean && \
     mkdir -p /app && echo "${THELOUNGE_VERSION}" > /app/version && chmod -R a+rX /app && \
     pkg clean -a && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* && \
-    find /usr/local -name '*.a' -delete && \
-    rm -rf /usr/local/share/doc /usr/local/share/man /usr/local/include /usr/local/llvm19/include /usr/local/llvm19/bin && \
-    rm -rf /usr/local/libexec/gcc14 /usr/local/bin/*-portbld-freebsd* /usr/local/*-portbld-freebsd* && \
-    rm -f /usr/local/bin/gcc* /usr/local/bin/g++* /usr/local/bin/gfortran* /usr/local/bin/cpp* /usr/local/bin/c++* && \
-    rm -f /usr/local/lib/libopcodes* /usr/local/lib/libbfd*
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
 RUN install -d -o bsd -g bsd "${THELOUNGE_HOME}" && chown -R bsd:bsd "${THELOUNGE_HOME}"
 
