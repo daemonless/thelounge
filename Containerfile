@@ -13,7 +13,7 @@ ARG FREEBSD_ARCH=amd64
 ARG UPSTREAM_URL="https://api.github.com/repos/thelounge/thelounge/releases/latest"
 ARG UPSTREAM_JQ=".tag_name"
 ARG HEALTHCHECK_ENDPOINT="http://localhost:9000/"
-ARG PACKAGES="python3 py312-setuptools py312-build git node22 yarn-node22"
+ARG PACKAGES="python3 py312-setuptools py312-build git node24 yarn-node24"
 
 LABEL org.opencontainers.image.title="Thelounge" \
       org.opencontainers.image.description="The self-hosted web IRC client" \
@@ -39,11 +39,11 @@ ENV NODE_ENV production
 ENV NODE_OPTIONS=--disable-warning=ExperimentalWarning
 
 RUN pkg-slim enable && \
-    pkg update && pkg install -y python3 ${PACKAGES} && \
+    pkg update && pkg install -y ${PACKAGES} && \
     yarn --non-interactive --frozen-lockfile global add thelounge@${THELOUNGE_VERSION} && \
     yarn --non-interactive cache clean && \
     mkdir -p /app && echo "${THELOUNGE_VERSION}" > /app/version && chmod -R a+rX /app && \
-    pkg clean -a && \
+    pkg clean -ay && \
     rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
 RUN install -d -o bsd -g bsd "${THELOUNGE_HOME}" && chown -R bsd:bsd "${THELOUNGE_HOME}"
