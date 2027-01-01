@@ -2,7 +2,7 @@ name: thelounge
 
 x-daemonless:
   title: "Thelounge"
-  category: "Utilities"
+  category: "Automation & Comms"
   description: "The self-hosted web IRC client on FreeBSD."
   upstream_url: "https://github.com/thelounge/thelounge"
   web_url: "https://thelounge.chat/"
